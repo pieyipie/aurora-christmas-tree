@@ -98,7 +98,7 @@
 
   /* ---------- 音乐按钮 ---------- */
   #snd{
-    position:fixed;right:2.2vw;bottom:2.4vh;z-index:6;
+    position:fixed;right:4vw;bottom:calc(2.4vh + env(safe-area-inset-bottom));z-index:6;
     width:34px;height:34px;border-radius:50%;
     border:1px solid rgba(180,215,255,.22);
     background:rgba(10,20,36,.35);
@@ -121,8 +121,8 @@
   #hint.hide{opacity:0}
 
   @media (max-aspect-ratio: 1/1){
-    .code{left:6vw;top:3.0vh;width:60vw;font-size:clamp(8px,2.05vw,13px);opacity:.62}
-    .poem{right:6vw;left:6vw;top:auto;bottom:5vh;width:auto;text-align:left}
+    .code{display:none}
+    .poem{right:6vw;left:6vw;top:auto;bottom:calc(5vh + env(safe-area-inset-bottom));width:auto;text-align:left}
     .poem .mc{font-size:clamp(22px,6.8vw,44px);margin-bottom:.28em}
     .poem .cn{font-size:clamp(11px,3.05vw,18px);line-height:1.72;letter-spacing:.06em}
     .poem .l{min-height:1.72em}
